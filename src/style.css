@@ -1,0 +1,62 @@
+:root {
+  background-color: #1a1a2e;
+  color:#eef0ff;
+  justify-content: flex-start;
+  padding: 5%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.city_name {
+  border-radius: 10px;
+  background-color:#242832;
+  border-color: #e0e0e0;
+  color:#eef0ff;
+}
+
+.search_weather {
+  border-radius: 10px;
+  background-color:#242832;
+  border-color: #eef0ff;
+  color: #eef0ff;
+}
+
+.search_bar {
+  display: flex;
+  gap: 10px;
+}
+
+.temp {
+  color: #e94560;
+  font-size: 60px;
+}
+
+.results {
+  background-color: #16213e;
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #eef0ff;
+  border-radius: 10px;
+  font-size: 20px;
+  max-width: 300px;
+  animation: fadeIn 0.4s ease;
+  font-style: italic;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.weather-details {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
